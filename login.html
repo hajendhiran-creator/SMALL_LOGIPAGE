@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    * {
+        padding: 0;
+        margin: 0;
+    }
+
+    body {
+        background-color: aqua;
+        display: flex;
+        flex-direction: row;
+        padding: 16px;
+        justify-content: center;
+        align-content: stretch;
+        flex-wrap: nowrap;
+    }
+
+    .box {
+        width: 300px;
+        height: 500px;
+        background-color: white;
+        border-radius: 25px;
+        padding: 40px;
+        font-family: sans-serif;
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+
+    }
+
+    .heading {
+        color: #000;
+    }
+
+    p {
+        opacity: 0.5;
+    }
+
+    .input_area {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    #email,
+    #password {
+        width: 275px;
+        padding: 10px;
+    }
+
+    .checkbox {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        font-size: x-small;
+    }
+
+    a.a_passworde {
+        margin-left: 90px;
+    }
+
+    input.button {
+        padding: 15px;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        background-color: #0046ff;
+        cursor: pointer;
+    }
+
+    .button1 {
+        padding: 15px;
+        color: rgb(0, 0, 0);
+        border: none;
+        cursor: pointer;
+        border-radius: 10px;
+    }
+
+    input[type="checkbox"] {
+        cursor: pointer;
+    }
+</style>
+
+<body>
+    <div class="box">
+        <div class="heading">
+            <p>Please enter your details</p>
+            <h2>Welcome Back !!!</h2>
+        </div>
+        <div class="input_area">
+            <input type="email" id="email" placeholder="Enter your email">
+            <input type="password" id="password" placeholder="Enter your password">
+            <div class="checkbox"><input type="checkbox">
+                <p class="checkbox_text">Remember for 30 days</p>
+                <a href="https://support.google.com/mail/answer/41078?hl=en&co=GENIE.Platform%3DDesktop"
+                    class="a_passworde">for get password</a>
+            </div>
+            <input type="submit" value="Sign up" class="button">
+            <input type="submit" value="Sign with Google" class="button1">
+            <hr>
+        </div>
+    </div>
+</body>
+
+</html>
